@@ -469,7 +469,7 @@
         <span class="kn">from</span><span class="w"> </span><span class="nn">urllib.request</span><span class="w"> </span><span class="kn">import</span> <span class="n">urlretrieve</span>
         <span class="n">local</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">urlretrieve</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">filename</span><span class="p">)</span>
         <span class="nb">print</span><span class="p">(</span><span class="s1">'Downloaded '</span> <span class="o">+</span> <span class="n">local</span><span class="p">)</span>
-    
+
 <span class="n">download</span><span class="p">(</span><span class="s1">'https://github.com/AllenDowney/ThinkComplexity/raw/v3/nb/utils.py'</span><span class="p">)</span>
 <span class="n">download</span><span class="p">(</span><span class="s1">'https://github.com/AllenDowney/ThinkComplexity/raw/v3/nb/Cell1D.py'</span><span class="p">)</span>
 <span class="n">download</span><span class="p">(</span><span class="s1">'https://github.com/AllenDowney/ThinkComplexity/raw/v3/nb/Cell2D.py'</span><span class="p">)</span>
@@ -537,7 +537,7 @@
 
     <span class="k">def</span><span class="w"> </span><span class="nf">step</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">K</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
 <span class="w">        </span><span class="sd">"""Executes one time step.</span>
-<span class="sd">        </span>
+
 <span class="sd">        returns: number of cells that toppled</span>
 <span class="sd">        """</span>
         <span class="n">toppling</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">array</span> <span class="o">&gt;</span> <span class="n">K</span>
@@ -547,17 +547,17 @@
         <span class="n">c</span> <span class="o">=</span> <span class="n">correlate2d</span><span class="p">(</span><span class="n">toppling</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">kernel</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">'same'</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">array</span> <span class="o">+=</span> <span class="n">c</span>
         <span class="k">return</span> <span class="n">num_toppled</span>
-    
+
     <span class="k">def</span><span class="w"> </span><span class="nf">drop</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="w">        </span><span class="sd">"""Increments a random cell."""</span>
         <span class="n">a</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">array</span>
         <span class="n">n</span><span class="p">,</span> <span class="n">m</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">shape</span>
         <span class="n">index</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="n">n</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
         <span class="n">a</span><span class="p">[</span><span class="n">index</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
-    
+
     <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="w">        </span><span class="sd">"""Runs until equilibrium.</span>
-<span class="sd">        </span>
+
 <span class="sd">        returns: duration, total number of topplings</span>
 <span class="sd">        """</span>
         <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
@@ -569,13 +569,13 @@
 
     <span class="k">def</span><span class="w"> </span><span class="nf">drop_and_run</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="w">        </span><span class="sd">"""Drops a random grain and runs to equilibrium.</span>
-<span class="sd">        </span>
+
 <span class="sd">        returns: duration, total_toppled</span>
 <span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">drop</span><span class="p">()</span>
         <span class="n">duration</span><span class="p">,</span> <span class="n">total_toppled</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
         <span class="k">return</span> <span class="n">duration</span><span class="p">,</span> <span class="n">total_toppled</span>
-    
+
     <span class="k">def</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="w">        </span><span class="sd">"""Draws the cells."""</span>
         <span class="n">draw_array</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">array</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">'YlOrRd'</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
@@ -964,7 +964,7 @@ Wall time: 19.2 s
     <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">level</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">levels</span><span class="p">):</span>
         <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span>
         <span class="n">draw_array</span><span class="p">(</span><span class="n">pile</span><span class="o">.</span><span class="n">array</span><span class="o">==</span><span class="n">level</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">'YlOrRd'</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-    
+
     <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -993,14 +993,14 @@ Wall time: 19.2 s
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">count_cells</span><span class="p">(</span><span class="n">a</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""Counts the number of cells in boxes with increasing size.</span>
-<span class="sd">    </span>
+
 <span class="sd">    a: NumPy array</span>
-<span class="sd">    </span>
+
 <span class="sd">    returns: array with three rows: i, i**2, and cell count</span>
 <span class="sd">    """</span>
     <span class="n">n</span><span class="p">,</span> <span class="n">m</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">shape</span>
     <span class="n">end</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">m</span><span class="p">)</span>
-    
+
     <span class="n">res</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">end</span><span class="p">,</span> <span class="mi">2</span><span class="p">):</span>
         <span class="n">top</span> <span class="o">=</span> <span class="p">(</span><span class="n">n</span><span class="o">-</span><span class="n">i</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span>
@@ -1008,7 +1008,7 @@ Wall time: 19.2 s
         <span class="n">box</span> <span class="o">=</span> <span class="n">a</span><span class="p">[</span><span class="n">top</span><span class="p">:</span><span class="n">top</span><span class="o">+</span><span class="n">i</span><span class="p">,</span> <span class="n">left</span><span class="p">:</span><span class="n">left</span><span class="o">+</span><span class="n">i</span><span class="p">]</span>
         <span class="n">total</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">box</span><span class="p">)</span>
         <span class="n">res</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">i</span><span class="p">,</span> <span class="n">i</span><span class="o">**</span><span class="mi">2</span><span class="p">,</span> <span class="n">total</span><span class="p">))</span>
-        
+
     <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="n">res</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1024,16 +1024,16 @@ Wall time: 19.2 s
 
 <span class="k">def</span><span class="w"> </span><span class="nf">box_count</span><span class="p">(</span><span class="n">pile</span><span class="p">,</span> <span class="n">level</span><span class="p">,</span> <span class="n">plot</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""Estimates the fractal dimension by box counting.</span>
-<span class="sd">    </span>
+
 <span class="sd">    pile: SandPile</span>
 <span class="sd">    level: which level from the pile to count</span>
 <span class="sd">    plot: boolean, whether to generate a plot</span>
-<span class="sd">    </span>
+
 <span class="sd">    returns: estimated fractal dimension</span>
 <span class="sd">    """</span>
     <span class="n">res</span> <span class="o">=</span> <span class="n">count_cells</span><span class="p">(</span><span class="n">pile</span><span class="o">.</span><span class="n">array</span><span class="o">==</span><span class="n">level</span><span class="p">)</span>
     <span class="n">steps</span><span class="p">,</span> <span class="n">steps2</span><span class="p">,</span> <span class="n">cells</span> <span class="o">=</span> <span class="n">res</span>
-    
+
     <span class="c1"># select the range where we have a nonzero number of cells</span>
     <span class="n">legit</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nonzero</span><span class="p">(</span><span class="n">cells</span><span class="p">)</span>
     <span class="n">steps</span> <span class="o">=</span> <span class="n">steps</span><span class="p">[</span><span class="n">legit</span><span class="p">]</span>
@@ -1044,7 +1044,7 @@ Wall time: 19.2 s
         <span class="c1"># only put labels on the left and bottom subplots</span>
         <span class="n">xlabel</span> <span class="o">=</span> <span class="s1">'Box Size'</span> <span class="k">if</span> <span class="n">level</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span> <span class="k">else</span> <span class="s1">''</span>
         <span class="n">ylabel</span> <span class="o">=</span> <span class="s1">'Cell Count'</span> <span class="k">if</span> <span class="n">level</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span> <span class="k">else</span> <span class="s1">''</span>
-    
+
         <span class="n">options</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">linestyle</span><span class="o">=</span><span class="s1">'dashed'</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'gray'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
         <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">steps</span><span class="p">,</span> <span class="n">steps2</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">)</span>
         <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">steps</span><span class="p">,</span> <span class="n">cells</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s1">'level=</span><span class="si">%d</span><span class="s1">'</span> <span class="o">%</span> <span class="n">level</span><span class="p">)</span>
@@ -1069,7 +1069,7 @@ Wall time: 19.2 s
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">box_count_four</span><span class="p">(</span><span class="n">pile</span><span class="p">,</span> <span class="n">levels</span><span class="o">=</span><span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">)):</span>
 <span class="w">    </span><span class="sd">"""Applies box counting to each level in the pile.</span>
-<span class="sd">    </span>
+
 <span class="sd">    pile: SandPile</span>
 <span class="sd">    levels: list of levels to check</span>
 <span class="sd">    """</span>
@@ -1080,7 +1080,7 @@ Wall time: 19.2 s
         <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span>
         <span class="n">dim</span> <span class="o">=</span> <span class="n">box_count</span><span class="p">(</span><span class="n">pile</span><span class="p">,</span> <span class="n">level</span><span class="p">,</span> <span class="n">plot</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
         <span class="n">dims</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">dim</span><span class="p">)</span>
-        
+
     <span class="k">return</span> <span class="n">dims</span>
 </pre></div>
 </div>
@@ -1132,8 +1132,17 @@ Wall time: 19.2 s
 <p><strong>Power spectrum:</strong> Any signal can be decomposed into a set of frequency components with different levels of <strong>power</strong>, which is related to amplitude or volume. The <strong>power spectrum</strong> of a signal is a function that shows the power of each frequency component.</p>
 <p><strong>Noise:</strong> In common use, <strong>noise</strong> is usually an unwanted sound, but in the context of signal processing, it is a signal that contains many frequency components.</p>
 <p>There are many kinds of noise. For example, “white noise” is a signal that has components with equal power over a wide range of frequencies.</p>
-<p>Other kinds of noise have different relationships between frequency and power. In “red noise”, the power at frequency <span class="math notranslate nohighlight">\(f\)</span> is <span class="math notranslate nohighlight">\(1/f^2\)</span>, which we can write like this: $<span class="math notranslate nohighlight">\(P(f) = 1/f^2\)</span><span class="math notranslate nohighlight">\( We can generalize this equation by replacing the exponent \)</span>2<span class="math notranslate nohighlight">\( with a parameter \)</span>\beta<span class="math notranslate nohighlight">\(: \)</span><span class="math notranslate nohighlight">\(P(f) = 1/f^\beta\)</span><span class="math notranslate nohighlight">\( When \)</span>\beta=0<span class="math notranslate nohighlight">\(, this equation describes white noise; when \)</span>\beta=2<span class="math notranslate nohighlight">\( it describes red noise. When the parameter is near 1, the result is called \)</span>1/f$ noise. More generally, noise with any value between 0 and 2 is called “pink”, because it’s between white and red.</p>
-<p>We can use this relationship to derive a test for pink noise. Taking the log of both sides yields $<span class="math notranslate nohighlight">\(\log P(f) = -\beta \log f\)</span><span class="math notranslate nohighlight">\( So if we plot \)</span>P(f)<span class="math notranslate nohighlight">\( versus \)</span>f<span class="math notranslate nohighlight">\( on a log-log scale, we expect a straight line with slope \)</span>-\beta$.</p>
+<p>Other kinds of noise have different relationships between frequency and power. In “red noise”, the power at frequency <span class="math notranslate nohighlight">\(f\)</span> is <span class="math notranslate nohighlight">\(1/f^2\)</span>, which we can write like this:</p>
+<div class="math notranslate nohighlight">
+\[P(f) = 1/f^2\]</div>
+<p>We can generalize this equation by replacing the exponent <span class="math notranslate nohighlight">\(2\)</span> with a parameter <span class="math notranslate nohighlight">\(\beta\)</span>:</p>
+<div class="math notranslate nohighlight">
+\[P(f) = 1/f^\beta\]</div>
+<p>When <span class="math notranslate nohighlight">\(\beta=0\)</span>, this equation describes white noise; when <span class="math notranslate nohighlight">\(\beta=2\)</span> it describes red noise. When the parameter is near 1, the result is called <span class="math notranslate nohighlight">\(1/f\)</span> noise. More generally, noise with any value between 0 and 2 is called “pink”, because it’s between white and red.</p>
+<p>We can use this relationship to derive a test for pink noise. Taking the log of both sides yields:</p>
+<div class="math notranslate nohighlight">
+\[\log P(f) = -\beta \log f\]</div>
+<p>So if we plot <span class="math notranslate nohighlight">\(P(f)\)</span> versus <span class="math notranslate nohighlight">\(f\)</span> on a log-log scale, we expect a straight line with slope <span class="math notranslate nohighlight">\(-\beta\)</span>.</p>
 <p>What does this have to do with the sand pile model? Suppose that every time a cell topples, it makes a sound. If we record a sand pile model while it’s running, what would it sound like? In the next section, we’ll simulate the sound of the sand pile model and see if it is pink noise.</p>
 </section>
 <section id="the-sound-of-sand">
@@ -1175,10 +1184,10 @@ Wall time: 19.2 s
 
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">freqs</span><span class="p">,</span> <span class="n">powers</span><span class="p">)</span>
 <span class="n">decorate</span><span class="p">(</span><span class="n">xlabel</span><span class="o">=</span><span class="s1">'Frequency'</span><span class="p">,</span>
-         <span class="n">xscale</span><span class="o">=</span><span class="s1">'log'</span><span class="p">,</span> 
+         <span class="n">xscale</span><span class="o">=</span><span class="s1">'log'</span><span class="p">,</span>
          <span class="n">xlim</span><span class="o">=</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1200</span><span class="p">],</span>
-         <span class="n">ylabel</span><span class="o">=</span><span class="s1">'Power'</span><span class="p">,</span> 
-         <span class="n">yscale</span><span class="o">=</span><span class="s1">'log'</span><span class="p">,</span> 
+         <span class="n">ylabel</span><span class="o">=</span><span class="s1">'Power'</span><span class="p">,</span>
+         <span class="n">yscale</span><span class="o">=</span><span class="s1">'log'</span><span class="p">,</span>
          <span class="n">ylim</span><span class="o">=</span><span class="p">[</span><span class="mf">1e-4</span><span class="p">,</span> <span class="mi">5</span><span class="p">])</span>
 
 <span class="n">savefig</span><span class="p">(</span><span class="s1">'figs/chap08-6'</span><span class="p">)</span>
@@ -1193,7 +1202,7 @@ Wall time: 19.2 s
 </div>
 </div>
 <p>For frequencies between 10 and 1000 (in arbitrary units), the spectrum falls on a straight line, which is what we expect for pink or red noise.</p>
-<p>The gray line in the figure has slope <span class="math notranslate nohighlight">\(-1.58\)</span>, which indicates that $<span class="math notranslate nohighlight">\(\log P(f) \sim -\beta \log f\)</span><span class="math notranslate nohighlight">\( with parameter \)</span>\beta=1.58$, which is the same parameter reported by Bak, Tang, and Wiesenfeld. This result confirms that the sand pile model generates pink noise.</p>
+<p>The gray line in the figure has slope <span class="math notranslate nohighlight">\(-1.58\)</span>, which indicates that <span class="math notranslate nohighlight">\(\log P(f) \sim -\beta \log f\)</span> with parameter <span class="math notranslate nohighlight">\(\beta=1.58\)</span>, which is the same parameter reported by Bak, Tang, and Wiesenfeld. This result confirms that the sand pile model generates pink noise.</p>
 <p><strong>Exercise:</strong>  Choose a different value of <code class="docutils literal notranslate"><span class="pre">nperseg</span></code> and run this analysis again.  What are the pros and cons of larger segment lengths?  Modify the code to run the model longer and see if you can get a less noisy estimate of the spectrum.</p>
 </section>
 <section id="reductionism-and-holism">

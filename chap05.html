@@ -470,7 +470,7 @@
         <span class="kn">from</span><span class="w"> </span><span class="nn">urllib.request</span><span class="w"> </span><span class="kn">import</span> <span class="n">urlretrieve</span>
         <span class="n">local</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">urlretrieve</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">filename</span><span class="p">)</span>
         <span class="nb">print</span><span class="p">(</span><span class="s1">'Downloaded '</span> <span class="o">+</span> <span class="n">local</span><span class="p">)</span>
-    
+
 <span class="n">download</span><span class="p">(</span><span class="s1">'https://github.com/AllenDowney/ThinkComplexity/raw/v3/nb/utils.py'</span><span class="p">)</span>
 <span class="n">download</span><span class="p">(</span><span class="s1">'https://github.com/AllenDowney/ThinkComplexity/raw/v3/nb/Cell1D.py'</span><span class="p">)</span>
 </pre></div>
@@ -536,7 +536,7 @@
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">n</span><span class="p">):</span>
     <span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="mi">2</span>
-    
+
 <span class="nb">print</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -860,8 +860,11 @@
 </section>
 <section id="cross-correlation">
 <h2><span class="section-number">5.11. </span>Cross-correlation<a class="headerlink" href="#cross-correlation" title="Link to this heading">#</a></h2>
-<p>The operation in the previous section — selecting elements from an array and adding them up — is an example of an operation that is so useful, in so many domains, that it has a name: <strong>cross-correlation</strong>. And NumPy provides a function, called <code class="docutils literal notranslate"><span class="pre">correlate</span></code>, that computes it. In this section I’ll show how we can use NumPy to write a simpler, faster version of <code class="docutils literal notranslate"><span class="pre">step</span></code>.</p>
-<p>The NumPy <code class="docutils literal notranslate"><span class="pre">correlate</span></code> function takes an array, <span class="math notranslate nohighlight">\(a\)</span>, and a “window”, <span class="math notranslate nohighlight">\(w\)</span>, with length <span class="math notranslate nohighlight">\(N\)</span> and computes a new array, <span class="math notranslate nohighlight">\(c\)</span>, where element <code class="docutils literal notranslate"><span class="pre">k</span></code> is the following summation: $<span class="math notranslate nohighlight">\(c_k = \sum_{n=0}^{N-1} a_{n+k} \cdot w_n\)</span>$ We can write this operation in Python like this:</p>
+<p>The operation in the previous section — selecting elements from an array and adding them up — is an example of an operation that is so useful, in so many domains, that it has a name: <strong>cross-correlation</strong>. And NumPy provides a function, called <code class="docutils literal notranslate"><span class="pre">correlate</span></code>, that computes it. In this section I’ll show how we can use NumPy to write a simpler, faster version of <code class="docutils literal notranslate"><span class="pre">step</span></code>.
+The NumPy <code class="docutils literal notranslate"><span class="pre">correlate</span></code> function takes an array, <span class="math notranslate nohighlight">\(a\)</span>, and a “window”, <span class="math notranslate nohighlight">\(w\)</span>, with length <span class="math notranslate nohighlight">\(N\)</span> and computes a new array, <span class="math notranslate nohighlight">\(c\)</span>, where element <span class="math notranslate nohighlight">\(k\)</span> is the following summation:</p>
+<div class="math notranslate nohighlight">
+\[c_k = \sum_{n=0}^{N-1} a_{n+k} \cdot w_n\]</div>
+<p>We can write this operation in Python like this:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">c_k</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">w</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
@@ -1059,9 +1062,9 @@
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">make_table</span><span class="p">(</span><span class="n">rule</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""Make the table for a given CA rule.</span>
-<span class="sd">    </span>
+
 <span class="sd">    rule: int 0-255</span>
-<span class="sd">    </span>
+
 <span class="sd">    returns: array of 8 0s and 1s</span>
 <span class="sd">    """</span>
     <span class="n">rule</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">rule</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">uint8</span><span class="p">)</span>
@@ -1208,7 +1211,7 @@
 <span class="sd">        """</span>
         <span class="n">a</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">array</span><span class="p">[:,</span> <span class="n">start</span><span class="p">:</span><span class="n">end</span><span class="p">]</span>
         <span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">'Blues'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
-        
+
         <span class="c1"># turn off axis tick marks</span>
         <span class="n">plt</span><span class="o">.</span><span class="n">xticks</span><span class="p">([])</span>
         <span class="n">plt</span><span class="o">.</span><span class="n">yticks</span><span class="p">([])</span>
@@ -1221,7 +1224,7 @@
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">draw_ca</span><span class="p">(</span><span class="n">rule</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">32</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""Makes and draw a 1D CA with a given rule.</span>
-<span class="sd">    </span>
+
 <span class="sd">    rule: int rule number</span>
 <span class="sd">    n: number of rows</span>
 <span class="sd">    """</span>
