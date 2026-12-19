@@ -24,48 +24,52 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=fa44fd50" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=a3416100" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'chap12';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="canonical" href="https://allendowney.github.io/ThinkComplexity/chap12.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -73,34 +77,30 @@
     <link rel="prev" title="11. Evolution" href="chap11.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -108,7 +108,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -116,15 +115,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -133,7 +176,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -163,15 +207,11 @@
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -222,9 +262,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -322,7 +367,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -336,25 +381,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -376,7 +413,7 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prisoners-dilemma">12.1. Prisoner’s Dilemma</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-problem-of-nice">12.2. The problem of nice</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prisoners-dilemma-tournaments">12.3. Prisoner’s dilemma tournaments</a></li>
@@ -409,29 +446,29 @@ document.write(`
 <p><a class="reference external" href="https://colab.research.google.com/github/AllenDowney/ThinkComplexity/blob/v3/soln/chap12.ipynb">Click here to run this notebook on Colab</a>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
-<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell tag_hide-cell docutils container">
-<details class="hide above-input">
+<details class="admonition hide above-input">
 <summary aria-label="Toggle hidden content">
-<span class="collapsed">Show code cell content</span>
-<span class="expanded">Hide code cell content</span>
+<p class="collapsed admonition-title">Show code cell content</p>
+<p class="expanded admonition-title">Hide code cell content</p>
 </summary>
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">os.path</span> <span class="kn">import</span> <span class="n">basename</span><span class="p">,</span> <span class="n">exists</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">os.path</span><span class="w"> </span><span class="kn">import</span> <span class="n">basename</span><span class="p">,</span> <span class="n">exists</span>
 
-<span class="k">def</span> <span class="nf">download</span><span class="p">(</span><span class="n">url</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">download</span><span class="p">(</span><span class="n">url</span><span class="p">):</span>
     <span class="n">filename</span> <span class="o">=</span> <span class="n">basename</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">exists</span><span class="p">(</span><span class="n">filename</span><span class="p">):</span>
-        <span class="kn">from</span> <span class="nn">urllib.request</span> <span class="kn">import</span> <span class="n">urlretrieve</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">urllib.request</span><span class="w"> </span><span class="kn">import</span> <span class="n">urlretrieve</span>
         <span class="n">local</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">urlretrieve</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">filename</span><span class="p">)</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Downloaded &#39;</span> <span class="o">+</span> <span class="n">local</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">'Downloaded '</span> <span class="o">+</span> <span class="n">local</span><span class="p">)</span>
     
-<span class="n">download</span><span class="p">(</span><span class="s1">&#39;https://github.com/AllenDowney/ThinkComplexity/raw/v3/nb/utils.py&#39;</span><span class="p">)</span>
+<span class="n">download</span><span class="p">(</span><span class="s1">'https://github.com/AllenDowney/ThinkComplexity/raw/v3/nb/utils.py'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -439,7 +476,7 @@ document.write(`
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">utils</span> <span class="kn">import</span> <span class="n">decorate</span><span class="p">,</span> <span class="n">savefig</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">decorate</span><span class="p">,</span> <span class="n">savefig</span>
 <span class="c1"># make a directory for figures</span>
 <span class="o">!</span>mkdir<span class="w"> </span>-p<span class="w"> </span>figs
 </pre></div>
@@ -508,57 +545,57 @@ document.write(`
 <p>Here is the class definition for these agents:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Agent</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Agent</span><span class="p">:</span>
     
     <span class="n">keys</span> <span class="o">=</span> <span class="p">[(</span><span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">),</span>
-            <span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="s1">&#39;C&#39;</span><span class="p">),</span>
-            <span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="s1">&#39;D&#39;</span><span class="p">),</span>
-            <span class="p">(</span><span class="s1">&#39;C&#39;</span><span class="p">,</span> <span class="s1">&#39;C&#39;</span><span class="p">),</span>
-            <span class="p">(</span><span class="s1">&#39;C&#39;</span><span class="p">,</span> <span class="s1">&#39;D&#39;</span><span class="p">),</span>
-            <span class="p">(</span><span class="s1">&#39;D&#39;</span><span class="p">,</span> <span class="s1">&#39;C&#39;</span><span class="p">),</span>
-            <span class="p">(</span><span class="s1">&#39;D&#39;</span><span class="p">,</span> <span class="s1">&#39;D&#39;</span><span class="p">)]</span>
+            <span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="s1">'C'</span><span class="p">),</span>
+            <span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">),</span>
+            <span class="p">(</span><span class="s1">'C'</span><span class="p">,</span> <span class="s1">'C'</span><span class="p">),</span>
+            <span class="p">(</span><span class="s1">'C'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">),</span>
+            <span class="p">(</span><span class="s1">'D'</span><span class="p">,</span> <span class="s1">'C'</span><span class="p">),</span>
+            <span class="p">(</span><span class="s1">'D'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">)]</span>
     
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">values</span><span class="p">,</span> <span class="n">fitness</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Initialize the agent.</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">values</span><span class="p">,</span> <span class="n">fitness</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Initialize the agent.</span>
 <span class="sd">        </span>
-<span class="sd">        values: sequence of &#39;C&#39; and &#39;D&#39;</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        values: sequence of 'C' and 'D'</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">values</span> <span class="o">=</span> <span class="n">values</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">responses</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">keys</span><span class="p">,</span> <span class="n">values</span><span class="p">))</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">fitness</span> <span class="o">=</span> <span class="n">fitness</span>
         
-    <span class="k">def</span> <span class="nf">reset</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Reset variables before a sequence of games.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">reset</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Reset variables before a sequence of games.</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">hist</span> <span class="o">=</span> <span class="p">[</span><span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">score</span> <span class="o">=</span> <span class="mi">0</span>
         
-    <span class="k">def</span> <span class="nf">past_responses</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">num</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Select the given number of most recent responses.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">past_responses</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">num</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Select the given number of most recent responses.</span>
 <span class="sd">        </span>
 <span class="sd">        num: integer number of responses</span>
 <span class="sd">        </span>
-<span class="sd">        returns: sequence of &#39;C&#39; and &#39;D&#39;</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        returns: sequence of 'C' and 'D'</span>
+<span class="sd">        """</span>
         <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">hist</span><span class="p">[</span><span class="o">-</span><span class="n">num</span><span class="p">:])</span>
     
-    <span class="k">def</span> <span class="nf">respond</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Choose a response based on the opponent&#39;s recent responses.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">respond</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Choose a response based on the opponent's recent responses.</span>
 <span class="sd">        </span>
 <span class="sd">        other: Agent</span>
 <span class="sd">        </span>
-<span class="sd">        returns: &#39;C&#39; or &#39;D&#39;</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        returns: 'C' or 'D'</span>
+<span class="sd">        """</span>
         <span class="n">key</span> <span class="o">=</span> <span class="n">other</span><span class="o">.</span><span class="n">past_responses</span><span class="p">()</span>
         <span class="n">resp</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">responses</span><span class="p">[</span><span class="n">key</span><span class="p">]</span>
         <span class="k">return</span> <span class="n">resp</span>
         
-    <span class="k">def</span> <span class="nf">append</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">resp</span><span class="p">,</span> <span class="n">pay</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Update based on the last response and payoff.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">append</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">resp</span><span class="p">,</span> <span class="n">pay</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Update based on the last response and payoff.</span>
 <span class="sd">        </span>
-<span class="sd">        resp: &#39;C&#39; or &#39;D&#39;</span>
+<span class="sd">        resp: 'C' or 'D'</span>
 <span class="sd">        pay: number</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">resp</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">score</span> <span class="o">+=</span> <span class="n">pay</span>
 </pre></div>
@@ -571,19 +608,19 @@ document.write(`
 <p>Here’s the genome for “always cooperate”</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">all_c</span> <span class="o">=</span> <span class="n">Agent</span><span class="p">(</span><span class="s1">&#39;CCCCCCC&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">all_c</span> <span class="o">=</span> <span class="n">Agent</span><span class="p">(</span><span class="s1">'CCCCCCC'</span><span class="p">)</span>
 <span class="n">all_c</span><span class="o">.</span><span class="n">responses</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{(None, None): &#39;C&#39;,
- (None, &#39;C&#39;): &#39;C&#39;,
- (None, &#39;D&#39;): &#39;C&#39;,
- (&#39;C&#39;, &#39;C&#39;): &#39;C&#39;,
- (&#39;C&#39;, &#39;D&#39;): &#39;C&#39;,
- (&#39;D&#39;, &#39;C&#39;): &#39;C&#39;,
- (&#39;D&#39;, &#39;D&#39;): &#39;C&#39;}
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{(None, None): 'C',
+ (None, 'C'): 'C',
+ (None, 'D'): 'C',
+ ('C', 'C'): 'C',
+ ('C', 'D'): 'C',
+ ('D', 'C'): 'C',
+ ('D', 'D'): 'C'}
 </pre></div>
 </div>
 </div>
@@ -591,19 +628,19 @@ document.write(`
 <p>And for “always defect”</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">all_d</span> <span class="o">=</span> <span class="n">Agent</span><span class="p">(</span><span class="s1">&#39;DDDDDDD&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">all_d</span> <span class="o">=</span> <span class="n">Agent</span><span class="p">(</span><span class="s1">'DDDDDDD'</span><span class="p">)</span>
 <span class="n">all_d</span><span class="o">.</span><span class="n">responses</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{(None, None): &#39;D&#39;,
- (None, &#39;C&#39;): &#39;D&#39;,
- (None, &#39;D&#39;): &#39;D&#39;,
- (&#39;C&#39;, &#39;C&#39;): &#39;D&#39;,
- (&#39;C&#39;, &#39;D&#39;): &#39;D&#39;,
- (&#39;D&#39;, &#39;C&#39;): &#39;D&#39;,
- (&#39;D&#39;, &#39;D&#39;): &#39;D&#39;}
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{(None, None): 'D',
+ (None, 'C'): 'D',
+ (None, 'D'): 'D',
+ ('C', 'C'): 'D',
+ ('C', 'D'): 'D',
+ ('D', 'C'): 'D',
+ ('D', 'D'): 'D'}
 </pre></div>
 </div>
 </div>
@@ -611,19 +648,19 @@ document.write(`
 <p>And for “tit for tat”</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tft</span> <span class="o">=</span> <span class="n">Agent</span><span class="p">(</span><span class="s1">&#39;CCDCDCD&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tft</span> <span class="o">=</span> <span class="n">Agent</span><span class="p">(</span><span class="s1">'CCDCDCD'</span><span class="p">)</span>
 <span class="n">tft</span><span class="o">.</span><span class="n">responses</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{(None, None): &#39;C&#39;,
- (None, &#39;C&#39;): &#39;C&#39;,
- (None, &#39;D&#39;): &#39;D&#39;,
- (&#39;C&#39;, &#39;C&#39;): &#39;C&#39;,
- (&#39;C&#39;, &#39;D&#39;): &#39;D&#39;,
- (&#39;D&#39;, &#39;C&#39;): &#39;C&#39;,
- (&#39;D&#39;, &#39;D&#39;): &#39;D&#39;}
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{(None, None): 'C',
+ (None, 'C'): 'C',
+ (None, 'D'): 'D',
+ ('C', 'C'): 'C',
+ ('C', 'D'): 'D',
+ ('D', 'C'): 'C',
+ ('D', 'D'): 'D'}
 </pre></div>
 </div>
 </div>
@@ -634,8 +671,8 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%</span><span class="k">add_method_to</span> Agent
 
     def copy(self, prob_mutate=0.05):
-        &quot;&quot;&quot;Make a copy of this agent.
-        &quot;&quot;&quot;
+        """Make a copy of this agent.
+        """
         if np.random.random() &gt; prob_mutate:
             values = self.values
         else:
@@ -651,13 +688,13 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%</span><span class="k">add_method_to</span> Agent
 
     def mutate(self):
-        &quot;&quot;&quot;Makes a copy of this agent&#39;s values, with one mutation.
+        """Makes a copy of this agent's values, with one mutation.
         
-        returns: sequence of &#39;C&#39; and &#39;D&#39;
-        &quot;&quot;&quot;
+        returns: sequence of 'C' and 'D'
+        """
         values = list(self.values)
         index = np.random.choice(len(values))
-        values[index] = &#39;C&#39; if values[index] == &#39;D&#39; else &#39;D&#39;
+        values[index] = 'C' if values[index] == 'D' else 'D'
         return values
 </pre></div>
 </div>
@@ -681,8 +718,8 @@ DDDDDDD
 DDDDDDD
 DDDDDDD
 DDDDDDD
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;]
+['D', 'C', 'D', 'D', 'D', 'D', 'D']
+['D', 'D', 'C', 'D', 'D', 'D', 'D']
 </pre></div>
 </div>
 </div>
@@ -707,23 +744,23 @@ DDDDDDD
 <p>The <code class="docutils literal notranslate"><span class="pre">Tournament</span></code> class encapsulates the details of the PD competition:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Tournament</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Tournament</span><span class="p">:</span>
     
-    <span class="n">payoffs</span> <span class="o">=</span> <span class="p">{(</span><span class="s1">&#39;C&#39;</span><span class="p">,</span> <span class="s1">&#39;C&#39;</span><span class="p">):</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span>
-               <span class="p">(</span><span class="s1">&#39;C&#39;</span><span class="p">,</span> <span class="s1">&#39;D&#39;</span><span class="p">):</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span>
-               <span class="p">(</span><span class="s1">&#39;D&#39;</span><span class="p">,</span> <span class="s1">&#39;C&#39;</span><span class="p">):</span> <span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span>
-               <span class="p">(</span><span class="s1">&#39;D&#39;</span><span class="p">,</span> <span class="s1">&#39;D&#39;</span><span class="p">):</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)}</span>
+    <span class="n">payoffs</span> <span class="o">=</span> <span class="p">{(</span><span class="s1">'C'</span><span class="p">,</span> <span class="s1">'C'</span><span class="p">):</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span>
+               <span class="p">(</span><span class="s1">'C'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">):</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span>
+               <span class="p">(</span><span class="s1">'D'</span><span class="p">,</span> <span class="s1">'C'</span><span class="p">):</span> <span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span>
+               <span class="p">(</span><span class="s1">'D'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">):</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)}</span>
     
     <span class="n">num_rounds</span> <span class="o">=</span> <span class="mi">6</span>
 
-    <span class="k">def</span> <span class="nf">play</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">agent1</span><span class="p">,</span> <span class="n">agent2</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Play a sequence of iterated PD rounds.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">play</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">agent1</span><span class="p">,</span> <span class="n">agent2</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Play a sequence of iterated PD rounds.</span>
 <span class="sd">        </span>
 <span class="sd">        agent1: Agent</span>
 <span class="sd">        agent2: Agent</span>
 
-<span class="sd">        returns: tuple of agent1&#39;s score, agent2&#39;s score </span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        returns: tuple of agent1's score, agent2's score </span>
+<span class="sd">        """</span>
         <span class="n">agent1</span><span class="o">.</span><span class="n">reset</span><span class="p">()</span>
         <span class="n">agent2</span><span class="o">.</span><span class="n">reset</span><span class="p">()</span>
         
@@ -755,13 +792,13 @@ DDDDDDD
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%</span><span class="k">add_method_to</span> Tournament
 
     def melee(self, agents, randomize=True):
-        &quot;&quot;&quot;Play each agent against two others.
+        """Play each agent against two others.
         
         Assigns the average score from the two games to agent.fitness
         
         agents: sequence of Agents
         randomize: boolean, whether to shuffle the agents
-        &quot;&quot;&quot;
+        """
         if randomize:
             agents = np.random.permutation(agents)
             
@@ -870,44 +907,44 @@ CCDCDCD 1.9166666666666667
 <p>From the Chapter 11 notebook, we will reuse <code class="docutils literal notranslate"><span class="pre">Simulation</span></code> and <code class="docutils literal notranslate"><span class="pre">Instrument</span></code>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Simulation</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Simulation</span><span class="p">:</span>
     
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fit_land</span><span class="p">,</span> <span class="n">agents</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Create the simulation:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fit_land</span><span class="p">,</span> <span class="n">agents</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Create the simulation:</span>
 <span class="sd">        </span>
 <span class="sd">        fit_land: FitnessLandscape object</span>
 <span class="sd">        agents: array of Agents</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">fit_land</span> <span class="o">=</span> <span class="n">fit_land</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">agents</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">agents</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">instruments</span> <span class="o">=</span> <span class="p">[]</span>
         
-    <span class="k">def</span> <span class="nf">add_instrument</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">instrument</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Adds an instrument to the list.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">add_instrument</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">instrument</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Adds an instrument to the list.</span>
 <span class="sd">        </span>
 <span class="sd">        instrument: Instrument object</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">instruments</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">instrument</span><span class="p">)</span>
         
-    <span class="k">def</span> <span class="nf">plot</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">index</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Plot the results from the indicated instrument.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">plot</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">index</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Plot the results from the indicated instrument.</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">instruments</span><span class="p">[</span><span class="n">index</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
         
-    <span class="k">def</span> <span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">num_steps</span><span class="o">=</span><span class="mi">500</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Run the given number of steps.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">num_steps</span><span class="o">=</span><span class="mi">500</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Run the given number of steps.</span>
 <span class="sd">        </span>
 <span class="sd">        num_steps: integer</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="c1"># initialize any instruments before starting</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">update_instruments</span><span class="p">()</span>
         
         <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">num_steps</span><span class="p">):</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">step</span><span class="p">()</span>
         
-    <span class="k">def</span> <span class="nf">step</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Simulate a time step and update the instruments.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">step</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Simulate a time step and update the instruments.</span>
+<span class="sd">        """</span>
         <span class="n">fits</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_fitnesses</span><span class="p">()</span>
         
         <span class="c1"># see who dies</span>
@@ -921,39 +958,39 @@ CCDCDCD 1.9166666666666667
         <span class="c1"># update any instruments</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">update_instruments</span><span class="p">()</span>
         
-    <span class="k">def</span> <span class="nf">update_instruments</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">update_instruments</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="k">for</span> <span class="n">instrument</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">instruments</span><span class="p">:</span>
             <span class="n">instrument</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
             
-    <span class="k">def</span> <span class="nf">get_locs</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Returns a list of agent locations.&quot;&quot;&quot;</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_locs</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Returns a list of agent locations."""</span>
         <span class="k">return</span> <span class="p">[</span><span class="nb">tuple</span><span class="p">(</span><span class="n">agent</span><span class="o">.</span><span class="n">loc</span><span class="p">)</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">agents</span><span class="p">]</span>
     
-    <span class="k">def</span> <span class="nf">get_fitnesses</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Returns an array of agent fitnesses.&quot;&quot;&quot;</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_fitnesses</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Returns an array of agent fitnesses."""</span>
         <span class="n">fits</span> <span class="o">=</span> <span class="p">[</span><span class="n">agent</span><span class="o">.</span><span class="n">fitness</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">agents</span><span class="p">]</span>
         <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">fits</span><span class="p">)</span>
     
-    <span class="k">def</span> <span class="nf">choose_dead</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ps</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Choose which agents die in the next timestep.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_dead</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ps</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Choose which agents die in the next timestep.</span>
 <span class="sd">        </span>
 <span class="sd">        ps: probability of survival for each agent</span>
 <span class="sd">        </span>
 <span class="sd">        returns: indices of the chosen ones</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">agents</span><span class="p">)</span>
         <span class="n">is_dead</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">random</span><span class="p">(</span><span class="n">n</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.1</span>
         <span class="n">index_dead</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nonzero</span><span class="p">(</span><span class="n">is_dead</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
         <span class="k">return</span> <span class="n">index_dead</span>
         
-    <span class="k">def</span> <span class="nf">choose_replacements</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">weights</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Choose which agents reproduce in the next timestep.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">choose_replacements</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">weights</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Choose which agents reproduce in the next timestep.</span>
 <span class="sd">        </span>
 <span class="sd">        n: number of choices</span>
 <span class="sd">        weights: array of weights</span>
 <span class="sd">        </span>
 <span class="sd">        returns: sequence of Agent objects</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="n">agents</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">agents</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="n">n</span><span class="p">,</span> <span class="n">replace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
         <span class="n">replacements</span> <span class="o">=</span> <span class="p">[</span><span class="n">agent</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">agents</span><span class="p">]</span>
         <span class="k">return</span> <span class="n">replacements</span>
@@ -963,23 +1000,23 @@ CCDCDCD 1.9166666666666667
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Instrument</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Computes a metric at each timestep.&quot;&quot;&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Instrument</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Computes a metric at each timestep."""</span>
     
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">metrics</span> <span class="o">=</span> <span class="p">[]</span>
         
-    <span class="k">def</span> <span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Compute the current metric.</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Compute the current metric.</span>
 <span class="sd">        </span>
 <span class="sd">        Appends to self.metrics.</span>
 <span class="sd">        </span>
 <span class="sd">        sim: Simulation object</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="c1"># child classes should implement this method</span>
         <span class="k">pass</span>
         
-    <span class="k">def</span> <span class="nf">plot</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">plot</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">):</span>
         <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">metrics</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -987,11 +1024,11 @@ CCDCDCD 1.9166666666666667
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">MeanFitness</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Computes mean fitness at each timestep.&quot;&quot;&quot;</span>
-    <span class="n">label</span> <span class="o">=</span> <span class="s1">&#39;Mean fitness&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">MeanFitness</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Computes mean fitness at each timestep."""</span>
+    <span class="n">label</span> <span class="o">=</span> <span class="s1">'Mean fitness'</span>
     
-    <span class="k">def</span> <span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
         <span class="n">mean</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nanmean</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">get_fitnesses</span><span class="p">())</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">metrics</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">mean</span><span class="p">)</span>
 </pre></div>
@@ -1001,14 +1038,14 @@ CCDCDCD 1.9166666666666667
 <p>Here’s the <code class="docutils literal notranslate"><span class="pre">__init__</span></code> method:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">PDSimulation</span><span class="p">(</span><span class="n">Simulation</span><span class="p">):</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">PDSimulation</span><span class="p">(</span><span class="n">Simulation</span><span class="p">):</span>
     
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">tournament</span><span class="p">,</span> <span class="n">agents</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Create the simulation:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">tournament</span><span class="p">,</span> <span class="n">agents</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Create the simulation:</span>
 <span class="sd">        </span>
 <span class="sd">        tournament: Tournament object</span>
 <span class="sd">        agents: sequence of agents</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">tournament</span> <span class="o">=</span> <span class="n">tournament</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">agents</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">agents</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">instruments</span> <span class="o">=</span> <span class="p">[]</span>
@@ -1023,8 +1060,8 @@ CCDCDCD 1.9166666666666667
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%</span><span class="k">add_method_to</span> PDSimulation
 
     def step(self):
-        &quot;&quot;&quot;Simulate a time step and update the instruments.
-        &quot;&quot;&quot;
+        """Simulate a time step and update the instruments.
+        """
         self.tournament.melee(self.agents)
         Simulation.step(self)
 </pre></div>
@@ -1037,8 +1074,8 @@ CCDCDCD 1.9166666666666667
 <p>We need a function to map from points per round (0 to 5) to probability of survival (0 to 1).  I’ll use a logistic curve.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">logistic</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">A</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">B</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">C</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">M</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">K</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">Q</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">nu</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Computes the generalized logistic function.</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">logistic</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">A</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">B</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">C</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">M</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">K</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">Q</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">nu</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Computes the generalized logistic function.</span>
 <span class="sd">    </span>
 <span class="sd">    A: controls the lower bound</span>
 <span class="sd">    B: controls the steepness of the transition </span>
@@ -1049,7 +1086,7 @@ CCDCDCD 1.9166666666666667
 <span class="sd">    nu: affects the symmetry of the transition</span>
 <span class="sd">    </span>
 <span class="sd">    returns: float or array</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">exponent</span> <span class="o">=</span> <span class="o">-</span><span class="n">B</span> <span class="o">*</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">M</span><span class="p">)</span>
     <span class="n">denom</span> <span class="o">=</span> <span class="n">C</span> <span class="o">+</span> <span class="n">Q</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">exponent</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">A</span> <span class="o">+</span> <span class="p">(</span><span class="n">K</span><span class="o">-</span><span class="n">A</span><span class="p">)</span> <span class="o">/</span> <span class="n">denom</span> <span class="o">**</span> <span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="n">nu</span><span class="p">)</span>
@@ -1059,13 +1096,13 @@ CCDCDCD 1.9166666666666667
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">prob_survive</span><span class="p">(</span><span class="n">scores</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Probability of survival, based on fitness.</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">prob_survive</span><span class="p">(</span><span class="n">scores</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Probability of survival, based on fitness.</span>
 <span class="sd">    </span>
 <span class="sd">    scores: sequence of scores, 0-5</span>
 <span class="sd">    </span>
 <span class="sd">    returns: probability</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">return</span> <span class="n">logistic</span><span class="p">(</span><span class="n">scores</span><span class="p">,</span> <span class="n">A</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span> <span class="n">B</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span> <span class="n">M</span><span class="o">=</span><span class="mf">2.5</span><span class="p">,</span> <span class="n">K</span><span class="o">=</span><span class="mf">0.9</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1076,7 +1113,7 @@ CCDCDCD 1.9166666666666667
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">scores</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
 <span class="n">probs</span> <span class="o">=</span> <span class="n">prob_survive</span><span class="p">(</span><span class="n">scores</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">scores</span><span class="p">,</span> <span class="n">probs</span><span class="p">)</span>
-<span class="n">decorate</span><span class="p">(</span><span class="n">xlabel</span><span class="o">=</span><span class="s1">&#39;Score&#39;</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s1">&#39;Probability of survival&#39;</span><span class="p">)</span>
+<span class="n">decorate</span><span class="p">(</span><span class="n">xlabel</span><span class="o">=</span><span class="s1">'Score'</span><span class="p">,</span> <span class="n">ylabel</span><span class="o">=</span><span class="s1">'Probability of survival'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1090,12 +1127,12 @@ CCDCDCD 1.9166666666666667
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%</span><span class="k">add_method_to</span> PDSimulation
 
     def choose_dead(self, fits):
-        &quot;&quot;&quot;Choose which agents die in the next timestep.
+        """Choose which agents die in the next timestep.
         
         fits: fitness of each agent
         
         returns: indices of the chosen ones
-        &quot;&quot;&quot;
+        """
         ps = prob_survive(fits)
         n = len(self.agents)
         is_dead = np.random.random(n) &gt; ps
@@ -1111,14 +1148,14 @@ CCDCDCD 1.9166666666666667
 <p>We might want to start with random agents.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">make_random_agents</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Make agents with random genotype.</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">make_random_agents</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Make agents with random genotype.</span>
 <span class="sd">    </span>
 <span class="sd">    n: number of agents</span>
 <span class="sd">    </span>
 <span class="sd">    returns: sequence of agents</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-    <span class="n">agents</span> <span class="o">=</span> <span class="p">[</span><span class="n">Agent</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">choice</span><span class="p">([</span><span class="s1">&#39;C&#39;</span><span class="p">,</span> <span class="s1">&#39;D&#39;</span><span class="p">],</span> <span class="n">size</span><span class="o">=</span><span class="mi">7</span><span class="p">))</span> 
+<span class="sd">    """</span>
+    <span class="n">agents</span> <span class="o">=</span> <span class="p">[</span><span class="n">Agent</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">choice</span><span class="p">([</span><span class="s1">'C'</span><span class="p">,</span> <span class="s1">'D'</span><span class="p">],</span> <span class="n">size</span><span class="o">=</span><span class="mi">7</span><span class="p">))</span> 
               <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span>
     <span class="k">return</span> <span class="n">agents</span>
 </pre></div>
@@ -1128,14 +1165,14 @@ CCDCDCD 1.9166666666666667
 <p>Or with all identical agents.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">make_identical_agents</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">values</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Make agents with the given genotype.</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">make_identical_agents</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">values</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Make agents with the given genotype.</span>
 <span class="sd">    </span>
 <span class="sd">    n: number of agents</span>
-<span class="sd">    values: sequence of &#39;C&#39; and &#39;D&#39;</span>
+<span class="sd">    values: sequence of 'C' and 'D'</span>
 <span class="sd">    </span>
 <span class="sd">    returns: sequence of agents</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">agents</span> <span class="o">=</span> <span class="p">[</span><span class="n">Agent</span><span class="p">(</span><span class="n">values</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">)]</span>
     <span class="k">return</span> <span class="n">agents</span>
 </pre></div>
@@ -1146,13 +1183,13 @@ CCDCDCD 1.9166666666666667
 <p><code class="docutils literal notranslate"><span class="pre">Niceness</span></code> measures the fraction of cooperation in the genotypes of the agents after each time step:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Niceness</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Fraction of cooperation in all genotypes.&quot;&quot;&quot;</span>
-    <span class="n">label</span> <span class="o">=</span> <span class="s1">&#39;Niceness&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Niceness</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Fraction of cooperation in all genotypes."""</span>
+    <span class="n">label</span> <span class="o">=</span> <span class="s1">'Niceness'</span>
         
-    <span class="k">def</span> <span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
         <span class="n">responses</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">agent</span><span class="o">.</span><span class="n">values</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">sim</span><span class="o">.</span><span class="n">agents</span><span class="p">])</span>
-        <span class="n">metric</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">responses</span> <span class="o">==</span> <span class="s1">&#39;C&#39;</span><span class="p">)</span>
+        <span class="n">metric</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">responses</span> <span class="o">==</span> <span class="s1">'C'</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">metrics</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">metric</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1162,13 +1199,13 @@ CCDCDCD 1.9166666666666667
 <p><code class="docutils literal notranslate"><span class="pre">Opening</span></code> tracks the fraction of agents that cooperate in the first round:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Opening</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Fraction of agents that cooperate on the first round.&quot;&quot;&quot;</span>
-    <span class="n">label</span> <span class="o">=</span> <span class="s1">&#39;Opening&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Opening</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Fraction of agents that cooperate on the first round."""</span>
+    <span class="n">label</span> <span class="o">=</span> <span class="s1">'Opening'</span>
         
-    <span class="k">def</span> <span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
         <span class="n">responses</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">agent</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">sim</span><span class="o">.</span><span class="n">agents</span><span class="p">])</span>
-        <span class="n">metric</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">responses</span> <span class="o">==</span> <span class="s1">&#39;C&#39;</span><span class="p">)</span>
+        <span class="n">metric</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">responses</span> <span class="o">==</span> <span class="s1">'C'</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">metrics</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">metric</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1177,14 +1214,14 @@ CCDCDCD 1.9166666666666667
 <p><code class="docutils literal notranslate"><span class="pre">Retaliating</span></code> compares the number of elements in all genomes where an agent defects after the opponent defects (elements 2, 4, and 6) with the number of places where an agent defects after the opponent cooperates.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Retaliating</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Tendency to defect after opponent defects.&quot;&quot;&quot;</span>
-    <span class="n">label</span> <span class="o">=</span> <span class="s1">&#39;Retaliating&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Retaliating</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Tendency to defect after opponent defects."""</span>
+    <span class="n">label</span> <span class="o">=</span> <span class="s1">'Retaliating'</span>
         
-    <span class="k">def</span> <span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
         <span class="n">after_d</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">agent</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">2</span><span class="p">::</span><span class="mi">2</span><span class="p">]</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">sim</span><span class="o">.</span><span class="n">agents</span><span class="p">])</span>
         <span class="n">after_c</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">agent</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">1</span><span class="p">::</span><span class="mi">2</span><span class="p">]</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">sim</span><span class="o">.</span><span class="n">agents</span><span class="p">])</span>
-        <span class="n">metric</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">after_d</span> <span class="o">==</span> <span class="s1">&#39;D&#39;</span><span class="p">)</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">after_c</span> <span class="o">==</span> <span class="s1">&#39;D&#39;</span><span class="p">)</span>
+        <span class="n">metric</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">after_d</span> <span class="o">==</span> <span class="s1">'D'</span><span class="p">)</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">after_c</span> <span class="o">==</span> <span class="s1">'D'</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">metrics</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">metric</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1193,14 +1230,14 @@ CCDCDCD 1.9166666666666667
 <p><code class="docutils literal notranslate"><span class="pre">Forgiving</span></code> checks whether agents might be more likely to cooperate after D-C in the previous two rounds, compared to C-D.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Forgiving</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Tendency to cooperate if opponent cooperates after defecting.&quot;&quot;&quot;</span>
-    <span class="n">label</span> <span class="o">=</span> <span class="s1">&#39;Forgiving&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Forgiving</span><span class="p">(</span><span class="n">Instrument</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Tendency to cooperate if opponent cooperates after defecting."""</span>
+    <span class="n">label</span> <span class="o">=</span> <span class="s1">'Forgiving'</span>
         
-    <span class="k">def</span> <span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">sim</span><span class="p">):</span>
         <span class="n">after_dc</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">agent</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">sim</span><span class="o">.</span><span class="n">agents</span><span class="p">])</span>
         <span class="n">after_cd</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">agent</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">sim</span><span class="o">.</span><span class="n">agents</span><span class="p">])</span>
-        <span class="n">metric</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">after_dc</span> <span class="o">==</span> <span class="s1">&#39;C&#39;</span><span class="p">)</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">after_cd</span> <span class="o">==</span> <span class="s1">&#39;C&#39;</span><span class="p">)</span>
+        <span class="n">metric</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">after_dc</span> <span class="o">==</span> <span class="s1">'C'</span><span class="p">)</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">after_cd</span> <span class="o">==</span> <span class="s1">'C'</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">metrics</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">metric</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1217,7 +1254,7 @@ CCDCDCD 1.9166666666666667
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">tour</span> <span class="o">=</span> <span class="n">Tournament</span><span class="p">()</span>
 
-<span class="n">agents</span> <span class="o">=</span> <span class="n">make_identical_agents</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="s1">&#39;DDDDDDD&#39;</span><span class="p">))</span>
+<span class="n">agents</span> <span class="o">=</span> <span class="n">make_identical_agents</span><span class="p">(</span><span class="mi">100</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="s1">'DDDDDDD'</span><span class="p">))</span>
 <span class="n">sim</span> <span class="o">=</span> <span class="n">PDSimulation</span><span class="p">(</span><span class="n">tour</span><span class="p">,</span> <span class="n">agents</span><span class="p">)</span>
 
 <span class="n">sim</span><span class="o">.</span><span class="n">add_instrument</span><span class="p">(</span><span class="n">MeanFitness</span><span class="p">())</span>
@@ -1247,15 +1284,15 @@ CCDCDCD 1.9166666666666667
 <p>And let’s look at some results.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">plot_result</span><span class="p">(</span><span class="n">index</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Plots the results of the indicated instrument.</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">plot_result</span><span class="p">(</span><span class="n">index</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Plots the results of the indicated instrument.</span>
 <span class="sd">    </span>
 <span class="sd">    index: integer</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">sim</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">index</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">)</span>
     <span class="n">instrument</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">instruments</span><span class="p">[</span><span class="n">index</span><span class="p">]</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">instrument</span><span class="o">.</span><span class="n">metrics</span><span class="p">[</span><span class="mi">1000</span><span class="p">:]))</span>
-    <span class="n">decorate</span><span class="p">(</span><span class="n">xlabel</span><span class="o">=</span><span class="s1">&#39;Time steps&#39;</span><span class="p">,</span> 
+    <span class="n">decorate</span><span class="p">(</span><span class="n">xlabel</span><span class="o">=</span><span class="s1">'Time steps'</span><span class="p">,</span> 
                      <span class="n">ylabel</span><span class="o">=</span><span class="n">instrument</span><span class="o">.</span><span class="n">label</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1264,8 +1301,8 @@ CCDCDCD 1.9166666666666667
 <p>The following figure shows mean fitness over time (using the <code class="docutils literal notranslate"><span class="pre">MeanFitness</span></code> instrument), where fitness is the average number of points scored per round of Prisoner’s Dilemma.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plot_result</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;C0&#39;</span><span class="p">)</span>
-<span class="n">savefig</span><span class="p">(</span><span class="s1">&#39;figs/chap12-1&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plot_result</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'C0'</span><span class="p">)</span>
+<span class="n">savefig</span><span class="p">(</span><span class="s1">'figs/chap12-1'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1287,14 +1324,14 @@ Saving figure to file figs/chap12-1
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">4</span><span class="p">))</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">1</span><span class="p">)</span>
 
-<span class="n">plot_result</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;C1&#39;</span><span class="p">)</span>
+<span class="n">plot_result</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'C1'</span><span class="p">)</span>
 <span class="n">decorate</span><span class="p">(</span><span class="n">ylim</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.05</span><span class="p">])</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">2</span><span class="p">)</span>
-<span class="n">plot_result</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;C2&#39;</span><span class="p">)</span>
+<span class="n">plot_result</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'C2'</span><span class="p">)</span>
 <span class="n">decorate</span><span class="p">(</span><span class="n">ylim</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.05</span><span class="p">])</span>
 
-<span class="n">savefig</span><span class="p">(</span><span class="s1">&#39;figs/chap12-2&#39;</span><span class="p">)</span>
+<span class="n">savefig</span><span class="p">(</span><span class="s1">'figs/chap12-2'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1315,7 +1352,7 @@ Saving figure to file figs/chap12-2
 <p>The other characteristics Axelrod identifies in successful strategies are retaliation and forgiveness. Here are the results from <code class="docutils literal notranslate"><span class="pre">Retaliating</span></code>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plot_result</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;C3&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plot_result</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'C3'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1331,7 +1368,7 @@ Saving figure to file figs/chap12-2
 <p>And here are the results from <code class="docutils literal notranslate"><span class="pre">Forgiving</span></code>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plot_result</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;C4&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plot_result</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'C4'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1353,106 +1390,106 @@ Saving figure to file figs/chap12-2
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;C&#39;, &#39;D&#39;]
-[&#39;C&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
-[&#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;, &#39;C&#39;, &#39;D&#39;, &#39;D&#39;]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'D', 'C', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'C', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'D', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'C', 'C', 'D', 'D']
+['D', 'D', 'C', 'D', 'D', 'C', 'C']
+['D', 'C', 'C', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'C', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'D', 'C', 'D', 'D', 'C', 'C']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'D', 'C', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'C', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'C']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['C', 'D', 'C', 'C', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['D', 'D', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'D', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'C']
+['D', 'D', 'C', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'D', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['C', 'C', 'D', 'D', 'C', 'C', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'C', 'C', 'D', 'D']
+['D', 'D', 'C', 'C', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'C', 'D']
+['C', 'C', 'D', 'D', 'C', 'D', 'D']
+['D', 'C', 'D', 'D', 'C', 'D', 'D']
 </pre></div>
 </div>
 </div>
@@ -1460,9 +1497,9 @@ Saving figure to file figs/chap12-2
 <p>And here are the most common genomes:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">pandas</span> <span class="kn">import</span> <span class="n">Series</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="kn">import</span> <span class="n">Series</span>
 
-<span class="n">responses</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;&#39;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">agent</span><span class="o">.</span><span class="n">values</span><span class="p">)</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">sim</span><span class="o">.</span><span class="n">agents</span><span class="p">]</span>
+<span class="n">responses</span> <span class="o">=</span> <span class="p">[</span><span class="s1">''</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">agent</span><span class="o">.</span><span class="n">values</span><span class="p">)</span> <span class="k">for</span> <span class="n">agent</span> <span class="ow">in</span> <span class="n">sim</span><span class="o">.</span><span class="n">agents</span><span class="p">]</span>
 <span class="n">Series</span><span class="p">(</span><span class="n">responses</span><span class="p">)</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -1581,15 +1618,17 @@ Name: count, dtype: int64
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prisoners-dilemma">12.1. Prisoner’s Dilemma</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-problem-of-nice">12.2. The problem of nice</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prisoners-dilemma-tournaments">12.3. Prisoner’s dilemma tournaments</a></li>
@@ -1662,8 +1701,8 @@ By Allen B. Downey
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
